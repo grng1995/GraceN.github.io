@@ -61,5 +61,5 @@ Tableau Public, Kaggle data
 **Data Source:** [Impact of Social Media on Health](https://www.kaggle.com/datasets/sumeakash/impact-of-social-media-on-health)
   
 **Files / Notebooks:**  
-- [View Dashboard](https://public.tableau.com/app/profile/grace.nguyen/viz/MentalHealthandSocialMedia_17760259315730/Howissocialmediaaffectingmentalhealth#1))
+- [View Dashboard](https://public.tableau.com/app/profile/grace.nguyen/viz/MentalHealthandSocialMedia_17760259315730/Howissocialmediaaffectingmentalhealth#1)
 
